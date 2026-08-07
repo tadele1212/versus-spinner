@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Us - Learn more about Versus Spinner Game mission, Web Audio API technology, Canvas particle confetti engine, and privacy guarantee.">
+  <title>About Us - Versus Spinner Game</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Modular Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app-container subpage-container">
+    <header>
+      <a href="index.html" class="brand">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-title">VERSUS SPINNER</span>
+      </a>
+
+      <div class="header-controls">
+        <a href="index.html" class="icon-btn">🎮 Play Game</a>
+        <button id="btn-theme" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme" onclick="toggleTheme()">🌙</button>
+        <button id="btn-hamburger" class="icon-btn hamburger-btn" title="Open Navigation Menu" aria-label="Open Navigation Drawer" onclick="toggleNavDrawer()">☰ Menu</button>
+      </div>
+    </header>
+
+    <main class="page-card">
+      <h1 class="page-title">ℹ️ About Us</h1>
+
+      <div class="content-body">
+        <p>Welcome to <strong>Versus Spinner Game</strong>, a modern, high-performance web application designed to deliver fast, unbiased, and visually stunning head-to-head battle decision making for friends, gamers, and decision-makers worldwide.</p>
+
+        <h2>Our Mission</h2>
+        <p>Our mission is to create engaging, lightweight web games that require zero installations, zero sign-ups, and zero intrusive tracking. Versus Spinner Game combines authentic physical rotational deceleration with dynamic Web Audio sound synthesis to bring physical game wheel excitement to any web browser.</p>
+
+        <h2>Modern Technology Stack</h2>
+        <p>Built from the ground up with clean, native web standards:</p>
+        <ul>
+          <li><strong>HTML5 & Vanilla JavaScript:</strong> Ultra-fast execution with minimal footprint and zero external framework overhead.</li>
+          <li><strong>Web Audio API Synthesizer:</strong> Generates authentic mechanical peg clicks, point scoring chimes, and victory fanfares in real time without audio file downloads.</li>
+          <li><strong>HTML5 Canvas Confetti:</strong> Renders 60 FPS celebratory particle cannons upon crowning match champions.</li>
+          <li><strong>Glassmorphism Theme System:</strong> Hand-crafted dark and light visual themes using HSL colors and CSS backdrop filters.</li>
+          <li><strong>Client-Side FileReader API:</strong> Enables 100% private custom avatar uploads that process locally inside your browser memory.</li>
+        </ul>
+
+        <h2>Commitment to Privacy & Fair Play</h2>
+        <p>We believe in transparent user privacy. No personal data, uploaded photos, or custom names leave your device. Every spin relies on unbiased JavaScript cryptographic random generation, guaranteeing equal 50/50 winning odds for both players.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand">
+            <span class="brand-icon">⚡</span>
+            <span class="brand-title">VERSUS SPINNER</span>
+          </a>
+          <p class="footer-tagline">The ultimate 1v1 battle spinner game for fast, fair, and fun competitive decision-making.</p>
+        </div>
+
+        <div class="footer-nav-group">
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Game</h4>
+            <a href="index.html" class="footer-link">🎮 Game Arena</a>
+            <a href="guide.html" class="footer-link">🎯 How to Play</a>
+            <a href="faq.html" class="footer-link">❓ FAQ</a>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Policies & Info</h4>
+            <a href="privacy.html" class="footer-link">🔒 Privacy Policy</a>
+            <a href="terms.html" class="footer-link">📜 Terms of Service</a>
+            <a href="about.html" class="footer-link">ℹ️ About Us</a>
+            <a href="contact.html" class="footer-link">✉️ Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2026 Versus Spinner Game. All rights reserved.
+        </div>
+        <div class="footer-status">
+          <span class="status-dot"></span> System Online • 100% Free & Fair Play
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Navigation Drawer (Hamburger Menu) -->
+  <div class="nav-drawer-overlay" id="nav-drawer-overlay" aria-hidden="true" onclick="if(event.target.id==='nav-drawer-overlay') closeNavDrawer();">
+    <div class="nav-drawer" id="nav-drawer">
+      <div class="nav-drawer-header">
+        <div class="brand">
+          <span class="brand-icon">⚡</span>
+          <span class="brand-title">MENU</span>
+        </div>
+        <button class="modal-close-btn" id="btn-close-drawer" title="Close Menu" aria-label="Close Navigation Menu" onclick="closeNavDrawer()">&times;</button>
+      </div>
+
+      <nav class="nav-drawer-menu">
+        <a href="index.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎮</span>
+          <span class="nav-item-text">Game Arena</span>
+        </a>
+
+        <a href="guide.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎯</span>
+          <span class="nav-item-text">How to Play & Guide</span>
+        </a>
+
+        <a href="faq.html" class="nav-drawer-item">
+          <span class="nav-item-icon">❓</span>
+          <span class="nav-item-text">FAQ</span>
+        </a>
+
+        <div class="nav-drawer-divider">LEGAL & POLICIES</div>
+
+        <a href="privacy.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🔒</span>
+          <span class="nav-item-text">Privacy Policy</span>
+        </a>
+
+        <a href="terms.html" class="nav-drawer-item">
+          <span class="nav-item-icon">📜</span>
+          <span class="nav-item-text">Terms of Service</span>
+        </a>
+
+        <a href="about.html" class="nav-drawer-item">
+          <span class="nav-item-icon">ℹ️</span>
+          <span class="nav-item-text">About Us</span>
+        </a>
+
+        <a href="contact.html" class="nav-drawer-item">
+          <span class="nav-item-icon">✉️</span>
+          <span class="nav-item-text">Contact Us</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
+

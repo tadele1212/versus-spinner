@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service for Versus Spinner Game. Read our terms regarding fair play, browser usage, disclaimers, and user conduct.">
+  <title>Terms of Service - Versus Spinner Game</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Modular Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app-container subpage-container">
+    <header>
+      <a href="index.html" class="brand">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-title">VERSUS SPINNER</span>
+      </a>
+
+      <div class="header-controls">
+        <a href="index.html" class="icon-btn">🎮 Play Game</a>
+        <button id="btn-theme" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme" onclick="toggleTheme()">🌙</button>
+        <button id="btn-hamburger" class="icon-btn hamburger-btn" title="Open Navigation Menu" aria-label="Open Navigation Drawer" onclick="toggleNavDrawer()">☰ Menu</button>
+      </div>
+    </header>
+
+    <main class="page-card">
+      <h1 class="page-title">📜 Terms of Service</h1>
+      <p style="opacity: 0.85;"><strong>Effective Date:</strong> August 7, 2026</p>
+
+      <div class="content-body">
+        <p>Welcome to <strong>Versus Spinner Game</strong>. By accessing or playing our web application, you agree to comply with and be bound by the following Terms of Service.</p>
+
+        <h2>1. Permitted Use License</h2>
+        <p>Permission is granted to temporarily access and play Versus Spinner Game for personal, non-commercial entertainment and decision-making purposes directly in your browser. This is a license grant, not a transfer of title.</p>
+
+        <h2>2. Fair Play & System Integrity</h2>
+        <p>Users agree not to attempt to reverse engineer, tamper with, or manipulate the cryptographic random number generator, continuous physics calculation algorithms, or client-side JavaScript execution environment.</p>
+
+        <h2>3. Intellectual Property Rights</h2>
+        <p>All original code, graphics, Web Audio synthesis algorithms, glassmorphism design tokens, and branding elements associated with Versus Spinner Game are protected by copyright and intellectual property laws.</p>
+
+        <h2>4. Disclaimer & Limitation of Liability</h2>
+        <p>Versus Spinner Game is provided on an 'as is' and 'as available' basis. We make no warranties, expressed or implied, regarding uninterrupted availability or error-free operation. In no event shall the site owners be liable for any damages arising out of the use or inability to use the game.</p>
+
+        <h2>5. Revisions to Terms</h2>
+        <p>We reserve the right to revise or update these Terms of Service at any time without prior notice. Continued use of the website constitutes acceptance of the modified terms.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand">
+            <span class="brand-icon">⚡</span>
+            <span class="brand-title">VERSUS SPINNER</span>
+          </a>
+          <p class="footer-tagline">The ultimate 1v1 battle spinner game for fast, fair, and fun competitive decision-making.</p>
+        </div>
+
+        <div class="footer-nav-group">
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Game</h4>
+            <a href="index.html" class="footer-link">🎮 Game Arena</a>
+            <a href="guide.html" class="footer-link">🎯 How to Play</a>
+            <a href="faq.html" class="footer-link">❓ FAQ</a>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Policies & Info</h4>
+            <a href="privacy.html" class="footer-link">🔒 Privacy Policy</a>
+            <a href="terms.html" class="footer-link">📜 Terms of Service</a>
+            <a href="about.html" class="footer-link">ℹ️ About Us</a>
+            <a href="contact.html" class="footer-link">✉️ Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2026 Versus Spinner Game. All rights reserved.
+        </div>
+        <div class="footer-status">
+          <span class="status-dot"></span> System Online • 100% Free & Fair Play
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Navigation Drawer (Hamburger Menu) -->
+  <div class="nav-drawer-overlay" id="nav-drawer-overlay" aria-hidden="true" onclick="if(event.target.id==='nav-drawer-overlay') closeNavDrawer();">
+    <div class="nav-drawer" id="nav-drawer">
+      <div class="nav-drawer-header">
+        <div class="brand">
+          <span class="brand-icon">⚡</span>
+          <span class="brand-title">MENU</span>
+        </div>
+        <button class="modal-close-btn" id="btn-close-drawer" title="Close Menu" aria-label="Close Navigation Menu" onclick="closeNavDrawer()">&times;</button>
+      </div>
+
+      <nav class="nav-drawer-menu">
+        <a href="index.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎮</span>
+          <span class="nav-item-text">Game Arena</span>
+        </a>
+
+        <a href="guide.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎯</span>
+          <span class="nav-item-text">How to Play & Guide</span>
+        </a>
+
+        <a href="faq.html" class="nav-drawer-item">
+          <span class="nav-item-icon">❓</span>
+          <span class="nav-item-text">FAQ</span>
+        </a>
+
+        <div class="nav-drawer-divider">LEGAL & POLICIES</div>
+
+        <a href="privacy.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🔒</span>
+          <span class="nav-item-text">Privacy Policy</span>
+        </a>
+
+        <a href="terms.html" class="nav-drawer-item">
+          <span class="nav-item-icon">📜</span>
+          <span class="nav-item-text">Terms of Service</span>
+        </a>
+
+        <a href="about.html" class="nav-drawer-item">
+          <span class="nav-item-icon">ℹ️</span>
+          <span class="nav-item-text">About Us</span>
+        </a>
+
+        <a href="contact.html" class="nav-drawer-item">
+          <span class="nav-item-icon">✉️</span>
+          <span class="nav-item-text">Contact Us</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
+

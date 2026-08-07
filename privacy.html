@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Versus Spinner Game. Learn how we handle your data, Google AdSense DoubleClick DART cookies, local image processing, and your rights under GDPR and CCPA.">
+  <title>Privacy Policy - Versus Spinner Game</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Modular Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app-container subpage-container">
+    <header>
+      <a href="index.html" class="brand">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-title">VERSUS SPINNER</span>
+      </a>
+
+      <div class="header-controls">
+        <a href="index.html" class="icon-btn">🎮 Play Game</a>
+        <button id="btn-theme" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme" onclick="toggleTheme()">🌙</button>
+        <button id="btn-hamburger" class="icon-btn hamburger-btn" title="Open Navigation Menu" aria-label="Open Navigation Drawer" onclick="toggleNavDrawer()">☰ Menu</button>
+      </div>
+    </header>
+
+    <main class="page-card">
+      <h1 class="page-title">🔒 Privacy Policy</h1>
+      <p style="opacity: 0.85;"><strong>Effective Date:</strong> August 7, 2026</p>
+
+      <div class="content-body">
+        <p>At <strong>Versus Spinner Game</strong> (accessible via our official website), visitor privacy is one of our top priorities. This Privacy Policy document outlines the types of information collected, recorded, and processed when you interact with our web application.</p>
+
+        <h2>1. Local Image Processing & Storage</h2>
+        <p>Versus Spinner Game is engineered to run locally inside your browser session. When you upload custom player avatars, the files are handled exclusively using the standard HTML5 <code>FileReader</code> API. No user photos, profile pictures, or player names are transmitted, uploaded, or saved on any remote server.</p>
+
+        <h2>2. Google AdSense & DoubleClick DART Cookies</h2>
+        <p>Google is a third-party advertising vendor on our site. Google uses cookies, known as DoubleClick DART cookies, to serve targeted advertisements based on your visit to this website and other websites across the Internet.</p>
+        <ul>
+          <li>Third-party advertising vendors (including Google) use cookies to serve ads based on users' prior visits to our website.</li>
+          <li>Google's use of advertising cookies enables it and its business partners to serve personalized ads tailored to user browsing history.</li>
+          <li>Users can opt out of personalized advertising at any time by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" style="color: var(--left-accent);">Google Ad Settings</a> or <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer" style="color: var(--left-accent);">aboutads.info</a>.</li>
+        </ul>
+
+        <h2>3. Log Files & Browser Analytics</h2>
+        <p>Like standard websites, Versus Spinner Game utilizes automated log files. Log details include internet protocol (IP) addresses, browser types, Internet Service Providers (ISP), referring/exit pages, date/time stamps, and click counts. This data is non-personally identifiable and is used solely for site maintenance, trend analysis, and performance optimization.</p>
+
+        <h2>4. GDPR & CCPA Data Rights</h2>
+        <p>Depending on your jurisdiction, you possess rights under the General Data Protection Regulation (GDPR) and California Consumer Privacy Act (CCPA):</p>
+        <ul>
+          <li><strong>Right to Access:</strong> You can request copies of any personal data held about you.</li>
+          <li><strong>Right to Erasure:</strong> You can request deletion of personal information where applicable.</li>
+          <li><strong>Right to Opt-Out:</strong> You have the right to direct businesses not to sell your personal information or serve personalized ads.</li>
+        </ul>
+
+        <h2>5. Children's Online Privacy Protection (COPPA)</h2>
+        <p>We prioritize protecting children online. Versus Spinner Game does not knowingly collect any personally identifiable information from children under 13 years of age. If you believe your child has provided personal information on our site, please contact us immediately for swift removal.</p>
+
+        <h2>6. Consent</h2>
+        <p>By using our website, you hereby consent to our Privacy Policy and agree to its terms.</p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand">
+            <span class="brand-icon">⚡</span>
+            <span class="brand-title">VERSUS SPINNER</span>
+          </a>
+          <p class="footer-tagline">The ultimate 1v1 battle spinner game for fast, fair, and fun competitive decision-making.</p>
+        </div>
+
+        <div class="footer-nav-group">
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Game</h4>
+            <a href="index.html" class="footer-link">🎮 Game Arena</a>
+            <a href="guide.html" class="footer-link">🎯 How to Play</a>
+            <a href="faq.html" class="footer-link">❓ FAQ</a>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Policies & Info</h4>
+            <a href="privacy.html" class="footer-link">🔒 Privacy Policy</a>
+            <a href="terms.html" class="footer-link">📜 Terms of Service</a>
+            <a href="about.html" class="footer-link">ℹ️ About Us</a>
+            <a href="contact.html" class="footer-link">✉️ Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2026 Versus Spinner Game. All rights reserved.
+        </div>
+        <div class="footer-status">
+          <span class="status-dot"></span> System Online • 100% Free & Fair Play
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Navigation Drawer (Hamburger Menu) -->
+  <div class="nav-drawer-overlay" id="nav-drawer-overlay" aria-hidden="true" onclick="if(event.target.id==='nav-drawer-overlay') closeNavDrawer();">
+    <div class="nav-drawer" id="nav-drawer">
+      <div class="nav-drawer-header">
+        <div class="brand">
+          <span class="brand-icon">⚡</span>
+          <span class="brand-title">MENU</span>
+        </div>
+        <button class="modal-close-btn" id="btn-close-drawer" title="Close Menu" aria-label="Close Navigation Menu" onclick="closeNavDrawer()">&times;</button>
+      </div>
+
+      <nav class="nav-drawer-menu">
+        <a href="index.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎮</span>
+          <span class="nav-item-text">Game Arena</span>
+        </a>
+
+        <a href="guide.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🎯</span>
+          <span class="nav-item-text">How to Play & Guide</span>
+        </a>
+
+        <a href="faq.html" class="nav-drawer-item">
+          <span class="nav-item-icon">❓</span>
+          <span class="nav-item-text">FAQ</span>
+        </a>
+
+        <div class="nav-drawer-divider">LEGAL & POLICIES</div>
+
+        <a href="privacy.html" class="nav-drawer-item">
+          <span class="nav-item-icon">🔒</span>
+          <span class="nav-item-text">Privacy Policy</span>
+        </a>
+
+        <a href="terms.html" class="nav-drawer-item">
+          <span class="nav-item-icon">📜</span>
+          <span class="nav-item-text">Terms of Service</span>
+        </a>
+
+        <a href="about.html" class="nav-drawer-item">
+          <span class="nav-item-icon">ℹ️</span>
+          <span class="nav-item-text">About Us</span>
+        </a>
+
+        <a href="contact.html" class="nav-drawer-item">
+          <span class="nav-item-icon">✉️</span>
+          <span class="nav-item-text">Contact Us</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
+
